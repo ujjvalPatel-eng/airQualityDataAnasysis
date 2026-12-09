@@ -45,3 +45,8 @@ pip install pandas numpy matplotlib seaborn
 - The notebook reads the dataset from `AirQualityUCI.xlsx`.
 - If you want to use the CSV file instead, update the file path in the notebook.
 - Visualizations show pollutant trends, temporal variations, and correlation heatmaps.
+
+## Author
+
+**Ujjval Patel**  
+Aspiring Data Analyst
